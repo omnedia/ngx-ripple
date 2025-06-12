@@ -14,6 +14,7 @@
     position: absolute;
     -webkit-mask-image: linear-gradient(180deg, #fff, transparent);
     mask-image: linear-gradient(180deg, #fff, transparent);
+    pointer-events: none;
 
     div {
       position: absolute;
